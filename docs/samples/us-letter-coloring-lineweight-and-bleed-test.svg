@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 612 792" role="img" aria-labelledby="title desc">
+  <title id="title">US Letter Home Coloring Page Line-Weight, Binding Margin &amp; Marker Bleed Test Sheet</title>
+  <desc id="desc">True-scale 8.5x11 inch (612x792 pt, 72 pt/in) printable calibration sheet for home coloring books featuring 0.50 in staple and 0.75 in spiral/3-hole binding clearance rails, a 0.50 pt to 2.50 pt line-weight and shape-clarity ladder, a 1.00 inch scale square, and 4 marker bleed-through test swatches.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #221F1D; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .muted { fill: #5E564F; }
+    .coral { stroke: #D4522E; }
+    .coral-fill { fill: #D4522E; }
+    .sage { stroke: #2E6B4E; }
+    .sage-fill { fill: #2E6B4E; }
+    .rule { stroke: #221F1D; fill: none; }
+    .hair { stroke: #D6CEC2; stroke-width: 0.85; fill: none; }
+  </style>
+
+  <!-- Full US Letter White Sheet -->
+  <rect x="0" y="0" width="612" height="792" fill="#FFFFFF"/>
+
+  <!-- Left Binding Gutter Rails: 0.50 in = 36 pt (staple) & 0.75 in = 54 pt (spiral / 3-hole punch) -->
+  <rect x="0" y="0" width="36" height="792" fill="#FFF7F3"/>
+  <rect x="36" y="0" width="18" height="792" fill="#F4F9F6"/>
+  <line x1="36" y1="0" x2="36" y2="792" stroke="#D4522E" stroke-width="1" stroke-dasharray="5 3"/>
+  <line x1="54" y1="0" x2="54" y2="792" stroke="#2E6B4E" stroke-width="1.1" stroke-dasharray="4 3"/>
+
+  <!-- 3-Hole Punch Reference Circles (US Standard 4.25 in = 306 pt apart, centered at y=396, 0.50 in from left edge = x=36) -->
+  <circle cx="30" cy="90" r="10.5" fill="#FFFFFF" stroke="#D4522E" stroke-width="1"/>
+  <circle cx="30" cy="396" r="10.5" fill="#FFFFFF" stroke="#D4522E" stroke-width="1"/>
+  <circle cx="30" cy="702" r="10.5" fill="#FFFFFF" stroke="#D4522E" stroke-width="1"/>
+  <text x="18" y="258" font-size="8.2" font-weight="700" class="coral-fill mono" transform="rotate(-90 18 258)">0.50&quot; STAPLE / 3-HOLE ZONE</text>
+  <text x="48" y="575" font-size="8.2" font-weight="700" class="sage-fill mono" transform="rotate(-90 48 575)">0.75&quot; SPIRAL / COMB SAFE GUTTER</text>
+
+  <!-- Safe Artwork Box (Right of 0.75 in gutter, 0.50 in top/bottom/right) -->
+  <rect x="66" y="36" width="510" height="720" fill="none" stroke="#221F1D" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="82" y="64" font-size="12.6" font-weight="700">HOME COLORING PAGE LINE-WEIGHT &amp; MARKER BLEED TEST (US LETTER)</text>
+  <text x="82" y="80" font-size="8.4" class="muted">Print at 100% Actual Size on target paper (20 lb copy vs. 28–32 lb laser). 72.00 pt = 1.00 in · CC0 Public Domain.</text>
+  <line x1="82" y1="90" x2="560" y2="90" stroke="#221F1D" stroke-width="1"/>
+
+  <!-- Section 1: 1.00 in Scale Square + Binding Gutter Callout -->
+  <text x="82" y="112" font-size="11.5" font-weight="700">1. Scale Verification Square &amp; Left Binding Clearance Check</text>
+
+  <rect x="82" y="124" width="72" height="72" class="rule" stroke-width="1.5"/>
+  <text x="118" y="157" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">1.00 in</text>
+  <text x="118" y="171" font-size="8.5" text-anchor="middle" class="muted mono">25.4 mm</text>
+  <text x="118" y="210" font-size="8.5" text-anchor="middle" class="mono">72.0 × 72.0 pt</text>
+
+  <rect x="172" y="124" width="388" height="86" rx="5" fill="#FDF9F2" stroke="#E4DACB" stroke-width="1"/>
+  <text x="184" y="143" font-size="9.6" font-weight="700">Binding Margin &amp; Duplex Quick-Check:</text>
+  <text x="184" y="159" font-size="8.8" class="muted">• Red dashed line = 0.50&quot; (12.7 mm) edge for corner staples or pocket folders.</text>
+  <text x="184" y="173" font-size="8.8" class="muted">• Green dashed line = 0.75&quot; (19.1 mm) safe rail for 3-ring binders &amp; spiral coils.</text>
+  <text x="184" y="187" font-size="8.8" class="muted">• Using a 2-sided printer? Enable &quot;Include blank reverse pages&quot; in your PDF so</text>
+  <text x="184" y="200" font-size="8.8" class="muted">  every coloring drawing stays single-sided automatically.</text>
+
+  <!-- Section 2: Coloring Line-Weight & Closed-Zone Clarity Ladder -->
+  <text x="82" y="242" font-size="11" font-weight="700">2. Coloring Line-Weight Clarity Ladder (0.50 pt – 2.50 pt, Pure #000 on #FFF)</text>
+  <text x="82" y="257" font-size="8.2" class="muted">Test Normal vs. Draft mode: outlines must stay crisp without grey fuzz so crayons and markers stay in bounds.</text>
+
+  <!-- Column headers -->
+  <text x="82" y="276" font-size="8.2" font-weight="700" class="mono muted">STROKE</text>
+  <text x="144" y="276" font-size="8.2" font-weight="700" class="mono muted">CURVED STROKE SAMPLE</text>
+  <text x="314" y="276" font-size="8.2" font-weight="700" class="mono muted">SHAPE</text>
+  <text x="376" y="276" font-size="8.2" font-weight="700" class="mono muted">BEST AGE / MEDIUM</text>
+
+  <!-- 0.50 pt -->
+  <g transform="translate(0, 294)">
+    <text x="82" y="4" font-size="8.8" class="mono">0.50 pt</text>
+    <path d="M 144 0 Q 182 -10 220 0 T 294 0" fill="none" stroke="#000000" stroke-width="0.5"/>
+    <circle cx="332" cy="0" r="9" fill="none" stroke="#000000" stroke-width="0.5"/>
+    <text x="376" y="4" font-size="8.3" class="muted">Fine detail / pencils (may break in Draft)</text>
+  </g>
+  <!-- 1.00 pt -->
+  <g transform="translate(0, 326)">
+    <text x="82" y="4" font-size="8.8" class="mono">1.00 pt</text>
+    <path d="M 144 0 Q 182 -10 220 0 T 294 0" fill="none" stroke="#000000" stroke-width="1"/>
+    <circle cx="332" cy="0" r="9" fill="none" stroke="#000000" stroke-width="1"/>
+    <text x="376" y="4" font-size="8.3" class="muted">Older kids &amp; adults · colored pencils</text>
+  </g>
+  <!-- 1.50 pt ★ -->
+  <g transform="translate(0, 358)">
+    <text x="82" y="4" font-size="8.8" font-weight="700" class="mono coral-fill">1.50 pt ★</text>
+    <path d="M 144 0 Q 182 -10 220 0 T 294 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+    <circle cx="332" cy="0" r="9" fill="none" stroke="#000000" stroke-width="1.5"/>
+    <text x="376" y="4" font-size="8.3" font-weight="700">All-ages sweet spot · markers &amp; pencils</text>
+  </g>
+  <!-- 2.00 pt ★ -->
+  <g transform="translate(0, 390)">
+    <text x="82" y="4" font-size="8.8" font-weight="700" class="mono coral-fill">2.00 pt ★</text>
+    <path d="M 144 0 Q 182 -10 220 0 T 294 0" fill="none" stroke="#000000" stroke-width="2"/>
+    <circle cx="332" cy="0" r="9" fill="none" stroke="#000000" stroke-width="2"/>
+    <text x="376" y="4" font-size="8.3" font-weight="700">Bold gift-book lines · crayons &amp; kids</text>
+  </g>
+  <!-- 2.50 pt -->
+  <g transform="translate(0, 422)">
+    <text x="82" y="4" font-size="8.8" class="mono">2.50 pt</text>
+    <path d="M 144 0 Q 182 -10 220 0 T 294 0" fill="none" stroke="#000000" stroke-width="2.5"/>
+    <circle cx="332" cy="0" r="9" fill="none" stroke="#000000" stroke-width="2.5"/>
+    <text x="376" y="4" font-size="8.3" class="muted">Toddlers · jumbo crayons &amp; markers</text>
+  </g>
+
+  <!-- Section 3: Marker Bleed-Through & Feathering Test Grid -->
+  <text x="82" y="466" font-size="11" font-weight="700">3. Marker Bleed-Through &amp; Ink Smear Test Boxes (Color Inside, Then Flip)</text>
+  <text x="82" y="481" font-size="8.2" class="muted">Place scrap paper underneath. Color each box with 2–3 passes, wait 15s, then check the back side + ink smear.</text>
+
+  <!-- 4 Test Boxes -->
+  <g transform="translate(82, 496)">
+    <rect x="0" y="0" width="110" height="86" fill="#FFFFFF" stroke="#000000" stroke-width="1.75"/>
+    <text x="55" y="18" font-size="8.8" font-weight="700" text-anchor="middle">BOX A: CRAYON</text>
+    <text x="55" y="75" font-size="7.8" text-anchor="middle" class="muted">Wax grip check</text>
+
+    <rect x="122" y="0" width="110" height="86" fill="#FFFFFF" stroke="#000000" stroke-width="1.75"/>
+    <text x="177" y="18" font-size="8.8" font-weight="700" text-anchor="middle">BOX B: PENCIL</text>
+    <text x="177" y="75" font-size="7.8" text-anchor="middle" class="muted">Paper tooth check</text>
+
+    <rect x="244" y="0" width="110" height="86" fill="#FFFFFF" stroke="#000000" stroke-width="1.75"/>
+    <text x="299" y="18" font-size="8.8" font-weight="700" text-anchor="middle">BOX C: WATER</text>
+    <text x="299" y="30" font-size="7.8" text-anchor="middle" class="muted">Washable marker</text>
+    <text x="299" y="75" font-size="7.8" text-anchor="middle" class="muted">Check inkjet smear</text>
+
+    <rect x="366" y="0" width="112" height="86" fill="#FFFFFF" stroke="#000000" stroke-width="1.75"/>
+    <text x="422" y="18" font-size="8.8" font-weight="700" text-anchor="middle" class="coral-fill">BOX D: ALCOHOL</text>
+    <text x="422" y="30" font-size="7.8" text-anchor="middle" class="muted">Ohuhu / Copic / Sharpie</text>
+    <text x="422" y="75" font-size="7.8" text-anchor="middle" class="coral-fill">Check reverse bleed</text>
+  </g>
+
+  <!-- Section 4: Paper Weight Log & Verdict Card -->
+  <rect x="82" y="602" width="478" height="92" rx="5" fill="#FDF9F2" stroke="#E4DACB" stroke-width="1"/>
+  <text x="94" y="621" font-size="9.6" font-weight="700">Paper &amp; Printer Benchmark Notes (Check Off What Passes):</text>
+  <text x="94" y="638" font-size="8.1" class="muted">☐ 20 lb (75 GSM) Copy Paper — Good for crayons/pencils; alcohol markers bleed (use blank backs + blotter).</text>
+  <text x="94" y="654" font-size="8.1" class="muted">☐ 28–32 lb (105–120 GSM) Laser / Presentation — Minimal pilling, crisp outlines; sweet spot for gift books.</text>
+  <text x="94" y="670" font-size="8.1" class="muted">☐ 65 lb (176 GSM) Light Cardstock — Best for heavy markers &amp; covers; check printer tray thickness limit.</text>
+  <text x="94" y="686" font-size="7.8" class="sage-fill mono">Tip: If Box C smears inkjet black ink, select &quot;Plain Normal / Matte&quot; and dry 2 min before coloring.</text>
+
+  <!-- Footer -->
+  <line x1="82" y1="712" x2="560" y2="712" class="hair"/>
+  <text x="82" y="728" font-size="8.5" class="muted">Custom dog &amp; cat photo coloring books (US Letter PDF): https://coloringbookpack.com/ · Christmas: /christmas</text>
+  <text x="82" y="742" font-size="8" class="muted mono">Sheet ID: CBP-CAL-LETTER-V1 · 8.50 × 11.00 in (612 × 792 pt) · Left Gutter 0.50&quot;/0.75&quot; · CC0 1.0</text>
+</svg>
